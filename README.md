@@ -1,4 +1,4 @@
-\# CareerShield AI
+﻿\# CareerShield AI
 
 
 
@@ -114,7 +114,7 @@ Assigns a risk category based on the calculated score.
 
 | Low | Below 25 |
 
-| Medium | 25–49 |
+| Medium | 25â€“49 |
 
 | High | 50 and above |
 
@@ -222,7 +222,7 @@ System Architecture Diagram
 
 <p align="center">
 
-&#x20; <img src="System\_Architecture.png" alt="CareerShield AI System Architecture" width="850"/>
+&#x20; <img src="System_Architecture.png" alt="CareerShield AI System Architecture" width="850"/>
 
 </p>
 
@@ -286,7 +286,7 @@ The scoring mechanism is intended for preliminary screening and does not indepen
 
 <p align="center">
 
-&#x20; <img src="evidence/01\_Login\_Page.png.png" alt="Login Page" width="850"/>
+&#x20; <img src="evidence/01_Login_Page.png.png" alt="Login Page" width="850"/>
 
 </p>
 
@@ -298,7 +298,7 @@ The scoring mechanism is intended for preliminary screening and does not indepen
 
 <p align="center">
 
-&#x20; <img src="evidence/02\_Dashboard.png.png" alt="Dashboard" width="850"/>
+&#x20; <img src="evidence/02_Dashboard.png.png" alt="Dashboard" width="850"/>
 
 </p>
 
@@ -306,7 +306,7 @@ The scoring mechanism is intended for preliminary screening and does not indepen
 
 <p align="center">
 
-&#x20; <img src="evidence/02\_Dashboard\_02.png.png" alt="Additional Dashboard View" width="850"/>
+&#x20; <img src="evidence/02_Dashboard_02.png.png" alt="Additional Dashboard View" width="850"/>
 
 </p>
 
@@ -318,7 +318,7 @@ The scoring mechanism is intended for preliminary screening and does not indepen
 
 <p align="center">
 
-&#x20; <img src="evidence/03\_Latest\_Job\_Postings.png.png" alt="Latest Job Postings" width="850"/>
+&#x20; <img src="evidence/03_Latest_Job_Postings.png.png" alt="Latest Job Postings" width="850"/>
 
 </p>
 
@@ -330,7 +330,7 @@ The scoring mechanism is intended for preliminary screening and does not indepen
 
 <p align="center">
 
-&#x20; <img src="evidence/04\_Job\_URL\_Investigation.png.png" alt="Job URL Investigation" width="850"/>
+&#x20; <img src="evidence/04_Job_URL_Investigation.png.png" alt="Job URL Investigation" width="850"/>
 
 </p>
 
@@ -342,7 +342,7 @@ The scoring mechanism is intended for preliminary screening and does not indepen
 
 <p align="center">
 
-&#x20; <img src="evidence/05\_Job\_Investigation\_Result.png.png" alt="Job Investigation Results" width="850"/>
+&#x20; <img src="evidence/05_Job_Investigation_Result.png.png" alt="Job Investigation Results" width="850"/>
 
 </p>
 
@@ -354,7 +354,7 @@ The scoring mechanism is intended for preliminary screening and does not indepen
 
 <p align="center">
 
-&#x20; <img src="evidence/06\_Risk\_Analysis.png.png" alt="Risk Analysis" width="850"/>
+&#x20; <img src="evidence/06_Risk_Analysis.png.png" alt="Risk Analysis" width="850"/>
 
 </p>
 
@@ -362,7 +362,7 @@ The scoring mechanism is intended for preliminary screening and does not indepen
 
 <p align="center">
 
-&#x20; <img src="evidence/06\_Risk\_Analysis\_02.png.png" alt="Additional Risk Analysis" width="850"/>
+&#x20; <img src="evidence/06_Risk_Analysis_02.png.png" alt="Additional Risk Analysis" width="850"/>
 
 </p>
 
@@ -374,7 +374,7 @@ The scoring mechanism is intended for preliminary screening and does not indepen
 
 <p align="center">
 
-&#x20; <img src="evidence/07\_AI\_Assistant.png.png" alt="AI Assistant" width="850"/>
+&#x20; <img src="evidence/07_AI_Assistant.png.png" alt="AI Assistant" width="850"/>
 
 </p>
 
@@ -382,7 +382,7 @@ The scoring mechanism is intended for preliminary screening and does not indepen
 
 <p align="center">
 
-&#x20; <img src="evidence/07\_AI\_Assistant\_02.png.png" alt="Additional AI Assistant View" width="850"/>
+&#x20; <img src="evidence/07_AI_Assistant_02.png.png" alt="Additional AI Assistant View" width="850"/>
 
 </p>
 
@@ -394,7 +394,7 @@ The scoring mechanism is intended for preliminary screening and does not indepen
 
 <p align="center">
 
-&#x20; <img src="evidence/08\_Investigation\_Records.png.png" alt="Investigation Records" width="850"/>
+&#x20; <img src="evidence/08_Investigation_Records.png.png" alt="Investigation Records" width="850"/>
 
 </p>
 
@@ -402,7 +402,7 @@ The scoring mechanism is intended for preliminary screening and does not indepen
 
 <p align="center">
 
-&#x20; <img src="evidence/08\_Investigation\_Records\_02.png.png" alt="Additional Investigation Records" width="850"/>
+&#x20; <img src="evidence/08_Investigation_Records_02.png.png" alt="Additional Investigation Records" width="850"/>
 
 </p>
 
@@ -414,71 +414,71 @@ The scoring mechanism is intended for preliminary screening and does not indepen
 
 ```text
 
-CareerShield\_AI/
+CareerShield_AI/
 
-│
+â”‚
 
-├── backend/
+â”œâ”€â”€ backend/
 
-│   ├── main.py
+â”‚   â”œâ”€â”€ main.py
 
-│   ├── auth.py
+â”‚   â”œâ”€â”€ auth.py
 
-│   ├── job\_sources.py
+â”‚   â”œâ”€â”€ job_sources.py
 
-│   ├── scoring.py
+â”‚   â”œâ”€â”€ scoring.py
 
-│   └── storage.py
+â”‚   â””â”€â”€ storage.py
 
-│
+â”‚
 
-├── react\_frontend/
+â”œâ”€â”€ react_frontend/
 
-│   ├── public/
+â”‚   â”œâ”€â”€ public/
 
-│   ├── src/
+â”‚   â”œâ”€â”€ src/
 
-│   │   ├── main.jsx
+â”‚   â”‚   â”œâ”€â”€ main.jsx
 
-│   │   ├── style.css
+â”‚   â”‚   â”œâ”€â”€ style.css
 
-│   │   └── templates/
+â”‚   â”‚   â””â”€â”€ templates/
 
-│   └── package.json
+â”‚   â””â”€â”€ package.json
 
-│
+â”‚
 
-├── data/
+â”œâ”€â”€ data/
 
-│   ├── careershield\_records.xlsx
+â”‚   â”œâ”€â”€ careershield_records.xlsx
 
-│   └── users.sqlite3
+â”‚   â””â”€â”€ users.sqlite3
 
-│
+â”‚
 
-├── evidence/
+â”œâ”€â”€ evidence/
 
-│   ├── Application Screenshots
+â”‚   â”œâ”€â”€ Application Screenshots
 
-│   └── EVIDENCE\_CHECKLIST.md
+â”‚   â””â”€â”€ EVIDENCE_CHECKLIST.md
 
-│
+â”‚
 
-├── tests/
+â”œâ”€â”€ tests/
 
-├── BRD.docx
+â”œâ”€â”€ BRD.docx
 
-├── ARCHITECTURE.md
+â”œâ”€â”€ ARCHITECTURE.md
 
-├── System\_Architecture.png
+â”œâ”€â”€ System_Architecture.png
 
-├── README.md
+â”œâ”€â”€ README.md
 
-├── README\_REACT.md
+â”œâ”€â”€ README_REACT.md
 
-├── requirements.txt
+â”œâ”€â”€ requirements.txt
 
-└── .gitignore
+â””â”€â”€ .gitignore
 
 ```
 
@@ -508,9 +508,9 @@ Step 1: Clone the Repository
 
 ```bash
 
-git clone https://github.com/venneladevireddy10-pixel/CareerShield\_AI.git
+git clone https://github.com/venneladevireddy10-pixel/CareerShield_AI.git
 
-cd CareerShield\_AI
+cd CareerShield_AI
 
 ```
 
@@ -562,7 +562,7 @@ Open a second terminal:
 
 ```bash
 
-cd react\_frontend
+cd react_frontend
 
 npm install
 
@@ -674,7 +674,7 @@ Local database files and investigation records are excluded from the public GitH
 
 | ARCHITECTURE.md | Technical architecture documentation |
 
-| System\_Architecture.png | System architecture diagram |
+| System_Architecture.png | System architecture diagram |
 
 | evidence/ | Application screenshots and evidence checklist |
 
@@ -698,7 +698,7 @@ Local database files and investigation records are excluded from the public GitH
 
 \*\*GitHub Repository:\*\*  
 
-https://github.com/venneladevireddy10-pixel/CareerShield\_AI
+https://github.com/venneladevireddy10-pixel/CareerShield_AI
 
 
 
@@ -709,4 +709,5 @@ https://github.com/venneladevireddy10-pixel/CareerShield\_AI
 \*\*CareerShield AI\*\*  
 
 \*Supporting safer and more informed recruitment decisions.\*
+
 
