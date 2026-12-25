@@ -1,18 +1,18 @@
-CareerShield AI
+# **CareerShield AI**
 
-PROJECT OVERVIEW
+## **PROJECT OVERVIEW**
 
 CareerShield AI is an AI-assisted job verification platform designed to help job seekers identify suspicious job opportunities. Users can submit a job URL or job description, and the system analyzes the available information to identify potential warning signs.
 
-The application provides a dashboard to view job analysis results, risk levels, investigation history, latest job postings, and an AI assistant.
+The application provides a professional dashboard to view job analysis results, risk levels, investigation history, latest job postings, and an AI assistant.
 
-BUSINESS PROBLEM
+## **BUSINESS PROBLEM**
 
 Many job seekers come across suspicious job postings on online platforms. Some fraudulent recruiters may ask for registration fees, personal credentials, OTPs, or payments by promising guaranteed employment.
 
 It can be difficult for job seekers to identify these warning signs manually. CareerShield AI helps users examine job information and understand possible risks before proceeding.
 
-PROJECT OBJECTIVES
+## **PROJECT OBJECTIVES**
 
 Identify suspicious job postings.
 
@@ -28,77 +28,75 @@ Provide an AI assistant for job-related queries.
 
 Display recent job opportunities through available public sources.
 
-APPLICATION MODULES
+## **APPLICATION MODULES**
 
-USER AUTHENTICATION
+### **USER AUTHENTICATION**
 
-Users can register and log in to access the application.
+Users can register and log in to access the application securely.
 
-DASHBOARD
+### **DASHBOARD**
 
 Displays an overview of job investigations, risk analysis information, and application statistics.
 
-LATEST JOB POSTINGS
+### **LATEST JOB POSTINGS**
 
 Displays recently available job opportunities retrieved through supported public job sources.
 
-JOB URL INVESTIGATION
+### **JOB URL INVESTIGATION**
 
 Users can enter a job URL to retrieve publicly accessible job information for analysis.
 
-JOB INVESTIGATION
+### **JOB INVESTIGATION**
 
 Users can submit job descriptions and receive a risk assessment with warning signs and explanations.
 
-RISK ANALYSIS
+### **RISK ANALYSIS**
 
 The system evaluates job information using predefined rules and assigns a risk score and risk category.
 
-AI ASSISTANT
+### **AI ASSISTANT**
 
 Provides an interface where users can ask questions related to job opportunities and job safety.
 
-INVESTIGATION RECORDS
+### **INVESTIGATION RECORDS**
 
 Stores previous job investigations in an Excel workbook for future reference.
 
-THREAT ANALYTICS
+### **THREAT ANALYTICS**
 
 Displays visual insights about investigated jobs and their risk categories.
 
-TECHNOLOGY STACK
+## **TECHNOLOGY STACK**
 
-Frontend: React.js, Vite, HTML, CSS, JavaScript
+| Technology | Purpose |
+|---|---|
+| React.js | Frontend development |
+| Vite | Frontend development server |
+| HTML, CSS, JavaScript | User interface |
+| Python | Backend programming |
+| FastAPI | REST API development |
+| Pydantic | Data validation |
+| Pandas | Data processing |
+| Excel | Investigation record storage |
+| SQLite | User authentication storage |
+| Recharts | Dashboard charts |
+| Lucide React | Icons |
+| Remotive Public API | Latest job postings |
+| Ollama | Local AI assistant integration, when configured |
+| Git | Version control |
+| GitHub | Source code management |
 
-Backend: Python, FastAPI
-
-Data Validation: Pydantic
-
-Data Processing: Pandas
-
-Storage: Excel and SQLite
-
-Charts: Recharts
-
-Icons: Lucide React
-
-Job Data Source: Remotive Public API
-
-AI Assistant: Ollama integration when configured
-
-Version Control: Git and GitHub
-
-SYSTEM ARCHITECTURE
+## **SYSTEM ARCHITECTURE**
 
 The application follows a frontend and backend architecture.
 
 React.js provides the user interface. FastAPI handles API requests and application logic. The analysis module evaluates job information using predefined risk detection rules. Pandas manages investigation records in Excel, while SQLite stores user authentication information.
 
-System Architecture Diagram
+**System Architecture Diagram**
 
-System_Architecture.png
+![System Architecture](System_Architecture.png)
 
-APPLICATION WORKFLOW
+## **APPLICATION WORKFLOW**
 
 User Registration and Login
 
@@ -116,25 +114,20 @@ The result is returned to the React dashboard.
 
 Investigation details are stored for future reference.
 
-RISK ANALYSIS METHODOLOGY
+## **RISK ANALYSIS METHODOLOGY**
 
 CareerShield AI uses predefined rules to identify suspicious job-related warning signs.
 
-Warning Sign                         Score
+| Warning Sign | Score |
+|---|---:|
+| Upfront Fee Request | 35 |
+| Credentials or OTP Request | 35 |
+| Guaranteed Job Selection | 15 |
+| Unrealistic Salary | 10 |
+| Urgent Payment or Action | 10 |
+| Off-Platform Communication | 10 |
 
-Upfront Fee Request                  35
-
-Credentials or OTP Request           35
-
-Guaranteed Job Selection             15
-
-Unrealistic Salary                    10
-
-Urgent Payment or Action              10
-
-Off-Platform Communication            10
-
-RISK CATEGORIES
+### **RISK CATEGORIES**
 
 Low Risk: Score below 25
 
@@ -144,50 +137,51 @@ High Risk: Score 50 or above
 
 The risk score represents detected warning signs. It does not prove that a job is fraudulent or represent a verified probability of fraud.
 
-APPLICATION SCREENSHOTS
+## **APPLICATION SCREENSHOTS**
 
-LOGIN PAGE
+### **LOGIN PAGE**
 
-evidence/01_Login_Page.png.png
+![Login Page](evidence/01_Login_Page.png.png)
 
-DASHBOARD
+### **DASHBOARD**
 
-evidence/02_Dashboard.png.png
+![Dashboard](evidence/02_Dashboard.png.png)
 
-evidence/02_Dashboard_02.png.png
+![Dashboard Overview](evidence/02_Dashboard_02.png.png)
 
-LATEST JOB POSTINGS
+### **LATEST JOB POSTINGS**
 
-evidence/03_Latest_Job_Postings.png.png
+![Latest Job Postings](evidence/03_Latest_Job_Postings.png.png)
 
-JOB URL INVESTIGATION
+### **JOB URL INVESTIGATION**
 
-evidence/04_Job_URL_Investigation.png.png
+![Job URL Investigation](evidence/04_Job_URL_Investigation.png.png)
 
-JOB INVESTIGATION RESULT
+### **JOB INVESTIGATION RESULT**
 
-evidence/05_Job_Investigation_Result.png.png
+![Job Investigation Result](evidence/05_Job_Investigation_Result.png.png)
 
-RISK ANALYSIS
+### **RISK ANALYSIS**
 
-evidence/06_Risk_Analysis.png.png
+![Risk Analysis](evidence/06_Risk_Analysis.png.png)
 
-evidence/06_Risk_Analysis_02.png.png
+![Risk Analysis Details](evidence/06_Risk_Analysis_02.png.png)
 
-AI ASSISTANT
+### **AI ASSISTANT**
 
-evidence/07_AI_Assistant.png.png
+![AI Assistant](evidence/07_AI_Assistant.png.png)
 
-evidence/07_AI_Assistant_02.png.png
+![AI Assistant Conversation](evidence/07_AI_Assistant_02.png.png)
 
-INVESTIGATION RECORDS
+### **INVESTIGATION RECORDS**
 
-evidence/08_Investigation_Records.png.png
+![Investigation Records](evidence/08_Investigation_Records.png.png)
 
-evidence/08_Investigation_Records_02.png.png
+![Investigation Records Details](evidence/08_Investigation_Records_02.png.png)
 
-PROJECT DIRECTORY STRUCTURE
+## **PROJECT DIRECTORY STRUCTURE**
 
+```text
 CareerShield_AI/
     backend/
         main.py
@@ -215,10 +209,11 @@ CareerShield_AI/
     README.md
     requirements.txt
     .gitignore
+```
 
-INSTALLATION AND EXECUTION
+## **INSTALLATION AND EXECUTION**
 
-PREREQUISITES
+### **PREREQUISITES**
 
 Python installed
 
@@ -226,43 +221,55 @@ Node.js and npm installed
 
 Git installed
 
-BACKEND SETUP
+### **BACKEND SETUP**
 
 Open PowerShell and navigate to the project folder.
 
+```powershell
 cd C:\Users\vennelad\Documents\CareerShield_AI
+```
 
 Install Python dependencies.
 
+```powershell
 py -m pip install -r requirements.txt
+```
 
 Start the backend server.
 
+```powershell
 py -m uvicorn backend.main:app --reload --host 127.0.0.1 --port 8000
+```
 
 Backend URL:
 
 http://127.0.0.1:8000/
 
-FRONTEND SETUP
+### **FRONTEND SETUP**
 
 Open another PowerShell terminal.
 
+```powershell
 cd C:\Users\vennelad\Documents\CareerShield_AI\react_frontend
+```
 
 Install frontend dependencies.
 
+```powershell
 npm install
+```
 
 Start the frontend application.
 
+```powershell
 npm run dev
+```
 
 Frontend URL:
 
 http://127.0.0.1:5173/
 
-DATA MANAGEMENT
+## **DATA MANAGEMENT**
 
 Excel is used to maintain job investigation records and chat history.
 
@@ -270,9 +277,9 @@ SQLite is used to store user authentication information.
 
 The Excel workbook contains investigation-related records and supporting rule information.
 
-Local database and data files are excluded from GitHub using .gitignore.
+Local database and data files are excluded from GitHub using `.gitignore`.
 
-LIMITATIONS AND CONSIDERATIONS
+## **LIMITATIONS AND CONSIDERATIONS**
 
 Job URL extraction depends on public website accessibility.
 
@@ -282,7 +289,7 @@ The application does not bypass CAPTCHA, login restrictions, or website security
 
 Risk results are based on predefined rules and available job information. Users should independently verify recruiters and employers before making payments or sharing personal information.
 
-FUTURE ENHANCEMENTS
+## **FUTURE ENHANCEMENTS**
 
 Integration with additional trusted job portals.
 
@@ -294,17 +301,17 @@ More comprehensive threat analytics.
 
 Additional AI-powered investigation capabilities.
 
-PROJECT DOCUMENTATION
+## **PROJECT DOCUMENTATION**
 
-Business Requirements Document: BRD.docx
+Business Requirements Document: `BRD.docx`
 
-System Architecture Document: ARCHITECTURE.md
+System Architecture Document: `ARCHITECTURE.md`
 
-System Architecture Diagram: System_Architecture.png
+System Architecture Diagram: `System_Architecture.png`
 
-Application Evidence: evidence/
+Application Evidence: `evidence/`
 
-REPOSITORY INFORMATION
+## **REPOSITORY INFORMATION**
 
 GitHub Repository:
 
