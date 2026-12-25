@@ -1,0 +1,31 @@
+@'
+# Environment and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# User data and databases
+data/*.xlsx
+data/*.sqlite3
+data/*.db
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# React / Node
+node_modules/
+dist/
+
+# Editor and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+'@ | Set-Content .gitignore
+# Backup files
+*.backup.*
